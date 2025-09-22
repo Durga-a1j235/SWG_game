@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(#dbeafe, #ff89f1);
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    margin: 20px 0;
+    font-size: 2.5rem;
+    color: #1f2937;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+.game {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.choice {
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+    border: 5px solid hsl(0, 0%, 0%);
+    border-radius: 50%;
+    cursor: pointer;
+    background: white;
+}
+
+.choice:hover {
+    position: static;
+    opacity: 80%;
+    background-color: #ffffff;
+}
+
+.choice img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Scoreboard */
+.score {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 80px;
+}
+
+.score div {
+    margin-top: 40px;
+    background: white;
+    border: 2px solid #4b5563;
+    border-radius: 10px;
+    padding: 10px 40px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Text inside scoreboard */
+.score p {
+    margin: 5px 10px;
+    font-size: 1.5rem;
+    color: #243b5c;
+}
+
+#hum, #comp-score {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ef4444;
+}
+/* Message Box */
+.message-box {
+    display: inline-block;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1f2937;
+    background: #fef9c3;
+    border: 2px solid #facc15;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out, pulseBox 2s infinite;
+}
